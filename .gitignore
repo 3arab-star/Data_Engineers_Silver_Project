@@ -1,0 +1,12 @@
+# Sales workbooks may contain confidential business data.
+*.xlsx
+*.xls
+
+# Local Python and Streamlit files.
+.venv/
+__pycache__/
+*.py[cod]
+.streamlit/secrets.toml
+
+# Generated modernization runtime hooks are not part of the dashboard app.
+.github/modernize/.runtime/

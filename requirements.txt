@@ -1,0 +1,7 @@
+streamlit>=1.57
+pandas
+numpy
+scipy
+plotly
+scikit-learn
+openpyxl
